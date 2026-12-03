@@ -102,8 +102,37 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 **Decisiones que apoya:** valorar si el crecimiento de v1.1 es coherente con el alcance añadido y ajustar la estimación de tamaño de una posible tercera iteración.
 ### NI-4. Progreso y entrega
 
-*(pendiente)*
+**Necesidad de información:** conocer si cumplo lo que me comprometo a entregar en cada incremento, cuánto tardan las unidades de trabajo en completarse y cómo se publican las versiones.
 
+**Preguntas**
+- ¿Qué proporción de las unidades de trabajo comprometidas he completado en cada incremento?
+- ¿Cuánto tiempo de calendario transcurre desde que empiezo una unidad hasta que la cierro?
+- ¿Cuándo y con qué commit se publica cada release, y cuánto tarda desde el último cambio relevante?
+
+**Atributos:** progreso respecto al plan, duración de las unidades de trabajo y entrega de versiones.
+
+**Medidas base**
+- Unidades de trabajo comprometidas por incremento (issues asignadas a cada iteración).
+- Unidades de trabajo completadas por incremento (issues cerradas).
+- Marca temporal de inicio de cada unidad (paso a *In progress*) y de finalización (cierre de la issue), obtenidas de GitHub.
+- URL, etiqueta, commit y fecha de publicación de v1.0 y v1.1.
+- Fecha del último commit relevante de cada incremento.
+
+**Medidas derivadas**
+- Cumplimiento del compromiso = unidades completadas / unidades comprometidas × 100.
+- Cycle time de una unidad = fecha de cierre − fecha de inicio (tiempo de calendario).
+- Frecuencia de publicación = número de releases por período.
+- Tiempo commit→release = fecha de publicación de la release − fecha del último commit relevante.
+
+**Indicadores:** cumplimiento del compromiso por incremento; cycle time medio y por unidad; fechas y tiempo commit→release de v1.0 y v1.1.
+
+**Fuente:** GitHub (issues, project, commits y releases) y el plan de iteraciones.
+
+**Periodicidad:** las marcas de tiempo se registran en el momento en que ocurre cada evento; el cálculo se hace al cerrar cada incremento.
+
+**Criterios de interpretación:** los intervalos se calculan a partir de marcas de tiempo, no de los minutos de esfuerzo. Si falta alguna marca, el valor se indica como no disponible y no se sustituye por cero ni se reconstruye. Una GitHub Release no es un despliegue en producción, por lo que las medidas de entrega no equivalen a las métricas DORA. No se infiere productividad ni calidad a partir del número de commits.
+
+**Decisiones que apoya:** ajustar el número de unidades comprometidas en una posible tercera iteración y evaluar si el flujo de trabajo es regular.
 ## 3. Definiciones de conteo
 
 Se aplica el mismo criterio en v1.0 y v1.1, con la misma herramienta o script:
