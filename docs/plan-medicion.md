@@ -145,16 +145,37 @@ Se aplica el mismo criterio en v1.0 y v1.1, con la misma herramienta o script:
 
 ## 4. Uso de Process Dashboard
 
-*(pendiente)*
+- Se utilizará la plantilla **PSP1** de Process Dashboard, una por incremento (v1.0 y v1.1).
+- Fases registradas: planificación, diseño, codificación, compilación, pruebas y postmortem.
+- **Tiempos:** se activa el cronómetro al empezar a trabajar y se pausa en cada interrupción, de modo que solo se registren minutos efectivos de trabajo.
+- **Defectos:** se registra cada defecto en el momento en que se detecta, indicando la fase de introducción, la fase de detección y los minutos de corrección.
+- **Estimación:** en la fase de planificación se estima el tamaño (LOC) y el esfuerzo del incremento. En el postmortem se anotan los valores reales.
+- **Respaldo:** al cerrar cada incremento se exportan los datos y se guardan en el repositorio, sin modificarlos después.
 
 ## 5. Uso de GitHub
 
-*(pendiente)*
+- **Repositorio:** un repositorio individual con commits pequeños y descriptivos, repartidos a lo largo del trabajo. No se reescribe el historial ni las etiquetas después de cada entrega.
+- **Milestones:** E1 Entrega plan medicion (6 dic), E2 Entrega version 1.0 (15 dic), E3 Entrega version 1.1 y mediciones (20 dic) y E4 Entrega informe individual (11 ene).
+- **Project:** tablero con las columnas Backlog, Ready, In progress, In review y Done, y dos iteraciones: Iteration 1 (7-15 dic, v1.0) e Iteration 2 (16-20 dic, v1.1).
+- **Issues:** cada unidad de trabajo es una issue, clasificada como Feature, Task o Bug y asignada a su milestone. Las unidades comprometidas de cada incremento son las issues asignadas a su iteración.
+- **Flujo de cada unidad:** se mueve a *In progress* solo cuando empiezo a trabajar en ella y se crea su rama desde la issue. Al terminar se abre un Pull Request con `Closes #n` y se fusiona, lo que cierra la issue y la pasa a *Done*.
+- **Marcas temporales:** el inicio de una unidad es su paso a *In progress* y el fin es el cierre de la issue. Las tarjetas se mueven en el momento real, nunca en bloque ni con posterioridad.
+- **Releases:** v1.0 y v1.1 se publican con etiqueta, commit identificable, descripción de las funcionalidades e instrucciones de compilación y ejecución.
 
 ## 6. Calidad de datos
 
-*(pendiente)*
+- Esfuerzo (minutos efectivos) y duración (tiempo de calendario) se registran y se analizan por separado.
+- Un valor no disponible no equivale a cero: si falta una marca temporal o una medida no es aplicable, se indica como no disponible según las convenciones de la plantilla oficial.
+- No se inventan ni se reconstruyen datos sin evidencia.
+- Los criterios de conteo (LOC, clases y métodos) son los mismos en v1.0 y v1.1.
+- Se conserva la trazabilidad entre Process Dashboard, el repositorio y el archivo estructurado de medidas de E3.
 
 ## 7. Limitaciones
 
-*(pendiente)*
+- LOC, clases y métodos son aproximaciones parciales al tamaño. No se infiere productividad global ni calidad a partir de LOC/hora, defectos por KLOC o número de commits.
+- No se mide la complejidad ciclomática (WMC), por ser opcional y requerir un analizador estático.
+- No se mide el tiempo de resolución de defectos, por no registrarse marcas de tiempo de detección y corrección.
+- No se utiliza integración continua, por lo que no hay resultados de CI.
+- Una GitHub Release no es un despliegue en producción, así que las medidas de entrega no equivalen a las métricas DORA.
+- Al ser un proyecto individual y pequeño, los datos de dos incrementos no permiten generalizar y la comparación con el grupo debe considerar las diferencias de alcance y de medición.
+- La plantilla oficial de datos se publicará antes de E3, por lo que este plan no fija nombres de campos.
