@@ -71,8 +71,35 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 **Decisiones que apoya:** reforzar la revisión previa a la compilación y a las pruebas en el incremento 2, y elegir la hipótesis de mejora.
 ### NI-3. Tamaño y complejidad estructural
 
-*(pendiente)*
+**Necesidad de información:** conocer cómo crece el producto entre v1.0 y v1.1 y cuál es su estructura, con un criterio de conteo constante.
 
+**Preguntas**
+- ¿Cuántas líneas de código, clases y métodos tiene cada versión?
+- ¿Cuánto código se incorpora o modifica en el incremento 2?
+- ¿Cómo evoluciona la estructura (tamaño medio de clases y métodos)?
+
+**Atributos:** tamaño físico del código y tamaño estructural.
+
+**Medidas base**
+- LOC por versión (v1.0 y v1.1), según el criterio del apartado 3.
+- Número de clases por versión.
+- Número de métodos por versión.
+- LOC incorporadas o modificadas en el incremento (Process Dashboard).
+
+**Medidas derivadas**
+- Crecimiento de LOC = LOC v1.1 − LOC v1.0, y en porcentaje sobre v1.0.
+- Métodos por clase = métodos / clases.
+- LOC por método = LOC / métodos.
+
+**Indicadores:** evolución de LOC, clases y métodos entre versiones; métodos por clase; LOC por método.
+
+**Fuente:** código del repositorio en las etiquetas v1.0 y v1.1 (script de conteo único) y Process Dashboard.
+
+**Periodicidad:** una medición al publicar cada release, con el mismo método y herramienta.
+
+**Criterios de interpretación:** LOC, clases y métodos son aproximaciones parciales al tamaño. No se equipara el número de líneas modificadas que muestra Git con el tamaño final del producto. La complejidad ciclomática (WMC) no se mide en esta práctica.
+
+**Decisiones que apoya:** valorar si el crecimiento de v1.1 es coherente con el alcance añadido y ajustar la estimación de tamaño de una posible tercera iteración.
 ### NI-4. Progreso y entrega
 
 *(pendiente)*
