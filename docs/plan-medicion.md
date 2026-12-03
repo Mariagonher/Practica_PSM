@@ -40,8 +40,35 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 **Decisiones que apoya:** ajustar la estimación del incremento 2 y formular la hipótesis de mejora.
 ### NI-2. Defectos y calidad
 
-*(pendiente)*
+**Necesidad de información:** conocer cuántos defectos introduzco, en qué fases, cuándo los detecto y cuánto esfuerzo cuesta corregirlos.
 
+**Preguntas**
+- ¿Cuántos defectos introduzco en cada fase y cuántos elimino en cada fase?
+- ¿Cuánto esfuerzo dedico a corregirlos?
+- ¿Aparecen defectos de regresión en v1.1 en funciones que ya funcionaban en v1.0?
+
+**Atributos:** inyección de defectos, eliminación de defectos y esfuerzo de corrección.
+
+**Medidas base**
+- Número de defectos por fase de introducción (Process Dashboard).
+- Número de defectos por fase de detección/eliminación (Process Dashboard).
+- Minutos dedicados a corregir cada defecto (Process Dashboard).
+- Número de incidencias de regresión en v1.1 (registro de defectos y issue de verificación).
+
+**Medidas derivadas**
+- Defectos por KLOC = defectos / LOC × 1000 (LOC según el apartado 3).
+- Porcentaje de defectos detectados antes de pruebas = defectos detectados en diseño, codificación y compilación / total × 100.
+- Esfuerzo de corrección = suma de minutos de corrección / esfuerzo real × 100.
+
+**Indicadores:** defectos por fase de introducción y de detección en cada incremento; defectos por KLOC; porcentaje del esfuerzo dedicado a corrección; número de defectos de regresión.
+
+**Fuente:** Process Dashboard (registro de defectos) y GitHub Issues para la regresión.
+
+**Periodicidad:** cada defecto se registra en el momento en que se detecta y corrige; análisis al cerrar cada incremento (postmortem).
+
+**Criterios de interpretación:** un porcentaje alto de defectos detectados tarde (en pruebas) indica que las revisiones previas son insuficientes. Los defectos por KLOC dependen del tamaño y no son una medida de calidad global del producto. Solo se compararán con las estadísticas grupales teniendo en cuenta las diferencias de alcance. No se mide el tiempo de resolución de defectos (medida condicionada), por no registrarse marcas de tiempo de detección y corrección.
+
+**Decisiones que apoya:** reforzar la revisión previa a la compilación y a las pruebas en el incremento 2, y elegir la hipótesis de mejora.
 ### NI-3. Tamaño y complejidad estructural
 
 *(pendiente)*
