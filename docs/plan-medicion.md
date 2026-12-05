@@ -28,8 +28,11 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 - Error absoluto = |real − estimado|.
 - Porcentaje de tiempo por fase = minutos de la fase / esfuerzo real × 100.
 - Productividad física = LOC / hora de esfuerzo (solo descriptiva).
+- Total Time planificado frente a real = esfuerzo planificado (min) y esfuerzo real (min) por incremento.
+- CPI (índice coste-rendimiento) = tiempo planificado / tiempo real; un valor menor que 1 indica que el trabajo costó más de lo previsto.
+- Comparación entre v1.0 y v1.1 del esfuerzo, la estimación y los defectos.
 
-**Indicadores:** error de estimación por incremento; distribución del esfuerzo por fase; evolución del error entre v1.0 y v1.1.
+**Indicadores:** error de estimación por incremento; Total Time planificado frente a real y CPI; distribución del esfuerzo por fase; LOC/hora; esfuerzo de corrección (Failure COQ, ver NI-2); evolución del error entre v1.0 y v1.1.
 
 **Fuente:** Process Dashboard (plantilla PSP1).
 
@@ -58,7 +61,7 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 **Medidas derivadas**
 - Defectos por KLOC = defectos / LOC × 1000 (LOC según el apartado 3).
 - Porcentaje de defectos detectados antes de pruebas = defectos detectados en diseño, codificación y compilación / total × 100.
-- Esfuerzo de corrección = suma de minutos de corrección / esfuerzo real × 100.
+- Esfuerzo de corrección (Failure COQ, coste de la calidad por fallos) = suma de minutos de corrección / esfuerzo real × 100. Es el porcentaje del tiempo dedicado a corregir defectos, calculado por Process Dashboard en su análisis de datos PSP.
 
 **Indicadores:** defectos por fase de introducción y de detección en cada incremento; defectos por KLOC; porcentaje del esfuerzo dedicado a corrección; número de defectos de regresión.
 
@@ -138,6 +141,7 @@ Este plan define cómo se medirá el desarrollo individual de un juego del ahorc
 Se aplica el mismo criterio en v1.0 y v1.1, con la misma herramienta o script:
 
 - **LOC:** líneas físicas de los ficheros `.java` de `src/main`. No se cuentan líneas en blanco, comentarios ni ficheros de prueba.
+- **Método de conteo de LOC:** se utiliza el contador de archivos y directorios de Process Dashboard (Archivo, Contar archivo/directorio) sobre el directorio de código fuente, con la misma configuración en v1.0 y v1.1. El total se anota en el Project Plan Summary (Total Size). Si se emplea un script propio, se aplica el mismo criterio en ambas versiones.
 - **Clases:** clases declaradas, incluidas las internas y los enums.
 - **Métodos:** métodos y constructores declarados.
 - **Esfuerzo:** minutos efectivos de trabajo registrados en Process Dashboard.
@@ -146,6 +150,7 @@ Se aplica el mismo criterio en v1.0 y v1.1, con la misma herramienta o script:
 ## 4. Uso de Process Dashboard
 
 - Se utilizará la plantilla **PSP1** de Process Dashboard, una por incremento (v1.0 y v1.1).
+- Se crea un proyecto independiente en la jerarquía de Process Dashboard para cada incremento (v1.0 y v1.1). Dentro de cada uno, el tiempo y los defectos se registran por unidad de trabajo (historia de usuario) al pasar por las fases de diseño, codificación, compilación y pruebas.
 - Fases registradas: planificación, diseño, codificación, compilación, pruebas y postmortem.
 - **Tiempos:** se activa el cronómetro al empezar a trabajar y se pausa en cada interrupción, de modo que solo se registren minutos efectivos de trabajo.
 - **Defectos:** se registra cada defecto en el momento en que se detecta, indicando la fase de introducción, la fase de detección y los minutos de corrección.
