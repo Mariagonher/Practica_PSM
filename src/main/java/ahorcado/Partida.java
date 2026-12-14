@@ -4,8 +4,11 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class Partida {
+    public static final int MAX_FALLOS = 6;
+
     private final String palabra;
     private final Set<Character> letrasAcertadas = new HashSet<>();
+    private int fallos = 0;
 
     public Partida(String palabra) {
         this.palabra = palabra;
@@ -17,6 +20,7 @@ public class Partida {
             letrasAcertadas.add(l);
             return true;
         }
+        fallos++;
         return false;
     }
 
@@ -36,5 +40,13 @@ public class Partida {
             }
         }
         return true;
+    }
+
+    public int getFallos() {
+        return fallos;
+    }
+
+    public boolean sinIntentos() {
+        return fallos >= MAX_FALLOS;
     }
 }

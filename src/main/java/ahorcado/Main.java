@@ -8,8 +8,10 @@ public class Main {
         Partida partida = new Partida(catalogo.elegirAleatoria());
         Scanner teclado = new Scanner(System.in);
 
-        while (!partida.palabraCompleta()) {
+        while (!partida.palabraCompleta() && !partida.sinIntentos()) {
+            System.out.println(Dibujo.dibujar(partida.getFallos()));
             System.out.println(partida.mostrarPalabra());
+            System.out.println("Fallos: " + partida.getFallos() + "/" + Partida.MAX_FALLOS);
             System.out.print("Introduce una letra: ");
             String entrada = teclado.nextLine().trim();
             if (entrada.length() != 1 || !Character.isLetter(entrada.charAt(0))) {
@@ -22,7 +24,10 @@ public class Main {
                 System.out.println("Esa letra no está.");
             }
         }
+        System.out.println(Dibujo.dibujar(partida.getFallos()));
         System.out.println(partida.mostrarPalabra());
-        System.out.println("¡Has adivinado la palabra!");
+        if (partida.palabraCompleta()) {
+            System.out.println("¡Has adivinado la palabra!");
+        }
     }
 }
