@@ -1,17 +1,40 @@
 package ahorcado;
 
+import java.util.HashSet;
+import java.util.Set;
+
 public class Partida {
     private final String palabra;
+    private final Set<Character> letrasAcertadas = new HashSet<>();
 
     public Partida(String palabra) {
         this.palabra = palabra;
     }
 
+    public boolean intentarLetra(char letra) {
+        char l = Character.toLowerCase(letra);
+        if (palabra.indexOf(l) >= 0) {
+            letrasAcertadas.add(l);
+            return true;
+        }
+        return false;
+    }
+
     public String mostrarPalabra() {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < palabra.length(); i++) {
-            sb.append("_ ");
+            char c = palabra.charAt(i);
+            sb.append(letrasAcertadas.contains(c) ? c : '_').append(' ');
         }
         return sb.toString().trim();
+    }
+
+    public boolean palabraCompleta() {
+        for (int i = 0; i < palabra.length(); i++) {
+            if (!letrasAcertadas.contains(palabra.charAt(i))) {
+                return false;
+            }
+        }
+        return true;
     }
 }
