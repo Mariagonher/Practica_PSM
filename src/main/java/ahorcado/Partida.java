@@ -41,6 +41,9 @@ public class Partida {
         }
         return true;
     }
+    public String getPalabra() {
+        return palabra;
+    }
 
     public int getFallos() {
         return fallos;

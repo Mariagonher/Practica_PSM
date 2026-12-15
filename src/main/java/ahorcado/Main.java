@@ -24,10 +24,14 @@ public class Main {
                 System.out.println("Esa letra no está.");
             }
         }
+
         System.out.println(Dibujo.dibujar(partida.getFallos()));
-        System.out.println(partida.mostrarPalabra());
         if (partida.palabraCompleta()) {
-            System.out.println("¡Has adivinado la palabra!");
+            System.out.println(partida.mostrarPalabra());
+            System.out.println("¡Victoria! Has adivinado la palabra.");
+        } else {
+            System.out.println("¡Derrota! Has agotado los " + Partida.MAX_FALLOS + " intentos.");
+            System.out.println("La palabra era: " + partida.getPalabra());
         }
     }
 }
