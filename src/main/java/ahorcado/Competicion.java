@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 public class Competicion {
     public static final int PARTIDAS = 5;
+    public static final int VICTORIAS_NECESARIAS = PARTIDAS / 2 + 1;
 
     private final Scanner teclado;
     private final String[] jugadores = {"Jugador 1", "Jugador 2"};
@@ -13,7 +14,9 @@ public class Competicion {
     }
 
     public void jugar() {
-        for (int ronda = 1; ronda <= PARTIDAS; ronda++) {
+        int[] victorias = new int[2];
+        int ronda = 1;
+        while (victorias[0] < VICTORIAS_NECESARIAS && victorias[1] < VICTORIAS_NECESARIAS) {
             int proponente = (ronda - 1) % 2;
             int adivinador = 1 - proponente;
             System.out.println("=== Partida " + ronda + " de " + PARTIDAS + " ===");
@@ -21,8 +24,20 @@ public class Competicion {
                     + jugadores[adivinador] + " la adivina.");
             String palabra = pedirPalabra(jugadores[proponente]);
             ocultarPantalla();
-            Juego.jugarPartida(new Partida(palabra), teclado);
+            boolean acierta = Juego.jugarPartida(new Partida(palabra), teclado);
+            int ganadorRonda = acierta ? adivinador : proponente;
+            victorias[ganadorRonda]++;
+            System.out.println("Punto para " + jugadores[ganadorRonda] + ".");
+            mostrarMarcador(victorias);
+            ronda++;
         }
+        int campeon = victorias[0] > victorias[1] ? 0 : 1;
+        System.out.println("¡" + jugadores[campeon] + " gana la competición!");
+    }
+
+    private void mostrarMarcador(int[] victorias) {
+        System.out.println("Marcador: " + jugadores[0] + " " + victorias[0]
+                + " - " + victorias[1] + " " + jugadores[1]);
     }
 
     private String pedirPalabra(String nombre) {

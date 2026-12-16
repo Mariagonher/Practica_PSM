@@ -6,7 +6,7 @@
 
 
 
-| Caso | Acción | Resultado esperado | Resultado obtenido |
+| Caso | Accion | Resultado esperado | Resultado obtenido |
 
 |---|---|---|---|
 
@@ -36,19 +36,19 @@ Regla aplicada: gana la competición quien llegue primero a 3 victorias (mejor d
 
 
 
-| Caso | Acción | Resultado esperado | Resultado obtenido |
+| Caso | Accion | Resultado esperado | Resultado obtenido |
 
 |---|---|---|---|
 
-| 7 | El adivinador acierta la palabra | Punto para el adivinador y se muestra el marcador | pendiente |
+| 7 | El adivinador acierta la palabra | Punto para el adivinador y se muestra el marcador | Correcto. Con "maria" el marcador pasó a 0-1 y con "loli" a 1-1 |
 
-| 8 | El adivinador falla 6 veces | Punto para el proponente y se muestra la palabra | pendiente |
+| 8 | El adivinador falla 6 veces | Punto para el proponente y se muestra la palabra | Correcto. Con "alma", "pepi" y "kiwi" se mostró la palabra y el punto fue para el proponente |
 
-| 9 | Terminar cualquier partida | Se muestra el marcador actualizado | pendiente |
+| 9 | Terminar cualquier partida | Se muestra el marcador actualizado | Correcto. Se mostró tras cada partida |
 
-| 10 | Un jugador llega a 3 victorias | La competición termina y se anuncia el ganador | pendiente |
+| 10 | Un jugador llega a 3 victorias | La competición termina y se anuncia el ganador | Correcto. Con 1-3 terminó en la partida 4 y anunció "Jugador 2 gana la competición" |
 
-| 11 | Marcador de 2-2 | Se juega la partida 5 y decide el ganador | pendiente |
+| 11 | Marcador de 2-2 | Se juega la partida 5 y decide el ganador | Correcto. Tras 2-2 en la partida 4 se jugó la partida 5 con "domino" y ganó el Jugador 2 (marcador final 2-3) |
 
-| 12 | Elegir modo 1 (regresión) | La partida contra el sistema funciona como antes | pendiente |
+| 12 | Elegir modo 1 (regresión) | La partida contra el sistema funciona como antes | Correcto. Una partida con victoria y otra con derrota, y rechazó entradas de más de una letra |
 
