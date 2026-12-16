@@ -8,14 +8,20 @@ public class Partida {
 
     private final String palabra;
     private final Set<Character> letrasAcertadas = new HashSet<>();
+    private final Set<Character> letrasUsadas = new HashSet<>();
     private int fallos = 0;
 
     public Partida(String palabra) {
         this.palabra = palabra;
     }
 
+    public boolean yaUsada(char letra) {
+        return letrasUsadas.contains(Character.toLowerCase(letra));
+    }
+
     public boolean intentarLetra(char letra) {
         char l = Character.toLowerCase(letra);
+        letrasUsadas.add(l);
         if (palabra.indexOf(l) >= 0) {
             letrasAcertadas.add(l);
             return true;
@@ -41,6 +47,7 @@ public class Partida {
         }
         return true;
     }
+
     public String getPalabra() {
         return palabra;
     }
