@@ -24,3 +24,31 @@
 
 Observación: en la partida 1 del modo 2, repetir la letra "e" sumó un fallo más.
 
+
+
+
+
+\## Historia #7: marcador y ganador de la competición
+
+
+
+Regla aplicada: gana la competición quien llegue primero a 3 victorias (mejor de cinco). Gana el punto de cada partida el adivinador si acierta la palabra, y el proponente si el adivinador agota los intentos. Por esto, la competición puede terminar antes de la partida 5 (esto modifica el caso 6 de la historia #6).
+
+
+
+| Caso | Acción | Resultado esperado | Resultado obtenido |
+
+|---|---|---|---|
+
+| 7 | El adivinador acierta la palabra | Punto para el adivinador y se muestra el marcador | pendiente |
+
+| 8 | El adivinador falla 6 veces | Punto para el proponente y se muestra la palabra | pendiente |
+
+| 9 | Terminar cualquier partida | Se muestra el marcador actualizado | pendiente |
+
+| 10 | Un jugador llega a 3 victorias | La competición termina y se anuncia el ganador | pendiente |
+
+| 11 | Marcador de 2-2 | Se juega la partida 5 y decide el ganador | pendiente |
+
+| 12 | Elegir modo 1 (regresión) | La partida contra el sistema funciona como antes | pendiente |
+
