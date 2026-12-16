@@ -14,7 +14,12 @@ public class Juego {
                 System.out.println("Escribe una sola letra.");
                 continue;
             }
-            if (partida.intentarLetra(entrada.charAt(0))) {
+            char letra = entrada.charAt(0);
+            if (partida.yaUsada(letra)) {
+                System.out.println("Ya has probado esa letra. No pierdes ningún intento.");
+                continue;
+            }
+            if (partida.intentarLetra(letra)) {
                 System.out.println("¡Acierto!");
             } else {
                 System.out.println("Esa letra no está.");
