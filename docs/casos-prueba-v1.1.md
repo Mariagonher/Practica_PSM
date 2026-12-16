@@ -6,7 +6,7 @@
 
 
 
-| Caso | Acción | Resultado esperado | Resultado obtenido |
+| Caso | Accion | Resultado esperado | Resultado obtenido |
 
 |---|---|---|---|
 
@@ -23,4 +23,32 @@
 | 6 | Jugar 5 partidas seguidas | Se juegan las 5 y el programa termina | Correcto. Se jugaron las 5 partidas y el programa terminó |
 
 Observación: en la partida 1 del modo 2, repetir la letra "e" sumó un fallo más.
+
+
+
+
+
+\## Historia #7: marcador y ganador de la competición
+
+
+
+Regla aplicada: gana la competición quien llegue primero a 3 victorias (mejor de cinco). Gana el punto de cada partida el adivinador si acierta la palabra, y el proponente si el adivinador agota los intentos. Por esto, la competición puede terminar antes de la partida 5 (esto modifica el caso 6 de la historia #6).
+
+
+
+| Caso | Accion | Resultado esperado | Resultado obtenido |
+
+|---|---|---|---|
+
+| 7 | El adivinador acierta la palabra | Punto para el adivinador y se muestra el marcador | Correcto. Con "maria" el marcador pasó a 0-1 y con "loli" a 1-1 |
+
+| 8 | El adivinador falla 6 veces | Punto para el proponente y se muestra la palabra | Correcto. Con "alma", "pepi" y "kiwi" se mostró la palabra y el punto fue para el proponente |
+
+| 9 | Terminar cualquier partida | Se muestra el marcador actualizado | Correcto. Se mostró tras cada partida |
+
+| 10 | Un jugador llega a 3 victorias | La competición termina y se anuncia el ganador | Correcto. Con 1-3 terminó en la partida 4 y anunció "Jugador 2 gana la competición" |
+
+| 11 | Marcador de 2-2 | Se juega la partida 5 y decide el ganador | Correcto. Tras 2-2 en la partida 4 se jugó la partida 5 con "domino" y ganó el Jugador 2 (marcador final 2-3) |
+
+| 12 | Elegir modo 1 (regresión) | La partida contra el sistema funciona como antes | Correcto. Una partida con victoria y otra con derrota, y rechazó entradas de más de una letra |
 
