@@ -52,3 +52,35 @@ Regla aplicada: gana la competición quien llegue primero a 3 victorias (mejor d
 
 | 12 | Elegir modo 1 (regresión) | La partida contra el sistema funciona como antes | Correcto. Una partida con victoria y otra con derrota, y rechazó entradas de más de una letra |
 
+
+
+
+
+
+
+
+
+
+
+\## Historia #8: la repetición de una letra no consume intento
+
+
+
+Regla aplicada: si el jugador introduce una letra que ya había introducido (acertada o fallada, en mayúscula o minúscula), se le avisa y no se suma ningún fallo.
+
+
+
+| Caso | Acción | Resultado esperado | Resultado obtenido |
+
+|---|---|---|---|
+
+| 13 | Repetir una letra acertada | Aviso de letra repetida, sin cambios en los fallos | pendiente |
+
+| 14 | Repetir una letra fallada | Aviso de letra repetida y los fallos no aumentan | pendiente |
+
+| 15 | Repetir una letra cambiando mayúscula/minúscula (a y A) | Se considera repetida | pendiente |
+
+| 16 | Introducir una letra nueva después de una repetida | Funciona con normalidad | pendiente |
+
+| 17 | Repetir una letra en el modo 2 (competición) | Mismo comportamiento que en el modo 1 | pendiente |
+
