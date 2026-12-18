@@ -106,21 +106,21 @@ Se ejecutan en el modo 1 (contra el sistema) los casos que cubren las historias 
 
 |---|---|---|---|---|
 
-| R1 | #2 | Arrancar una partida | Se muestra un guion por cada letra de la palabra | pendiente |
+| R1 | #2 | Arrancar una partida | Se muestra un guion por cada letra de la palabra | Correcto. Los guiones coincidieron con las letras de "metodo" (6), "ordenador" (9) y "clase" (5) |
 
-| R2 | #2 | Arrancar el programa varias veces | La palabra se elige del catálogo y cambia entre partidas | pendiente |
+| R2 | #2 | Arrancar el programa varias veces | La palabra se elige del catálogo y cambia entre partidas | Correcto. En 4 ejecuciones salieron "metodo", "ordenador", "clase" y "metodo" (repetida por azar) |
 
-| R3 | #3 | Introducir una letra que está en la palabra | Aparece en todas sus posiciones | pendiente |
+| R3 | #3 | Introducir una letra que está en la palabra | Aparece en todas sus posiciones | Aparece en todas sus posiciones | Correcto. La "o" apareció en las dos posiciones de "metodo" y de "ordenador" |
 
-| R4 | #3 | Introducir una letra en mayúscula | Se trata igual que la minúscula | pendiente |
+| R4 | #3 | Introducir una letra en mayúscula | Se trata igual que la minúscula | Introducir una letra en mayúscula | Se trata igual que la minúscula | Correcto. "A" se trató como la "a" ya usada y "M" como una "m" fallada |
 
-| R5 | #3 | Introducir varias letras, un número o nada | Se rechaza con aviso y no suma fallo | pendiente |
+| R5 | #3 | Introducir varias letras, un número o nada | Se rechaza con aviso y no suma fallo | Se rechaza con aviso y no suma fallo | Correcto. "av", "as", "5" y la línea vacía dieron "Escribe una sola letra" sin sumar fallos |
 
-| R6 | #4 | Introducir una letra que no está | Suma un fallo y el dibujo avanza | pendiente |
+| R6 | #4 | Introducir una letra que no está | Suma un fallo y el dibujo avanza | Correcto. Cada letra fallada sumó un fallo y el dibujo avanzó |
 
-| R7 | #4 | Llegar a 6 fallos | El dibujo se completa y la partida termina | pendiente |
+| R7 | #4 | Llegar a 6 fallos | El dibujo se completa y la partida termina | Correcto. Con "clase" se llegó a 6/6, el dibujo se completó y la partida terminó |
 
-| R8 | #5 | Adivinar la palabra completa | Mensaje de victoria | pendiente |
+| R8 | #5 | Adivinar la palabra completa | Mensaje de victoria | Correcto. Victoria con "metodo", "ordenador" y "metodo" |
 
-| R9 | #5 | Agotar los 6 intentos | Mensaje de derrota y se muestra la palabra | pendiente |
+| R9 | #5 | Agotar los 6 intentos | Mensaje de derrota y se muestra la palabra | Correcto. Con "clase" salió el mensaje de derrota y "La palabra era: clase" |
 
