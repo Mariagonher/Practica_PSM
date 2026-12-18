@@ -84,3 +84,43 @@ Regla aplicada: si el jugador introduce una letra que ya había introducido (ace
 
 | 17 | Repetir una letra en el modo 2 (competición) | Mismo comportamiento que en el modo 1 | Correcto. En modo 2 se repitieron letras acertadas (a), en mayúscula (A) y falladas (f, n) sin sumar fallos. |
 
+
+
+
+
+
+
+
+
+
+
+\## Historia #9: regresión de las funcionalidades de v1.0
+
+
+
+Se ejecutan en el modo 1 (contra el sistema) los casos que cubren las historias #2 a #5 de v1.0. Cambio intencionado ya conocido, que no se cuenta como regresión: repetir una letra ya no consume intento (historia #8).
+
+
+
+| Caso | Historia de v1.0 | Acción | Resultado esperado | Resultado obtenido |
+
+|---|---|---|---|---|
+
+| R1 | #2 | Arrancar una partida | Se muestra un guion por cada letra de la palabra | pendiente |
+
+| R2 | #2 | Arrancar el programa varias veces | La palabra se elige del catálogo y cambia entre partidas | pendiente |
+
+| R3 | #3 | Introducir una letra que está en la palabra | Aparece en todas sus posiciones | pendiente |
+
+| R4 | #3 | Introducir una letra en mayúscula | Se trata igual que la minúscula | pendiente |
+
+| R5 | #3 | Introducir varias letras, un número o nada | Se rechaza con aviso y no suma fallo | pendiente |
+
+| R6 | #4 | Introducir una letra que no está | Suma un fallo y el dibujo avanza | pendiente |
+
+| R7 | #4 | Llegar a 6 fallos | El dibujo se completa y la partida termina | pendiente |
+
+| R8 | #5 | Adivinar la palabra completa | Mensaje de victoria | pendiente |
+
+| R9 | #5 | Agotar los 6 intentos | Mensaje de derrota y se muestra la palabra | pendiente |
+
