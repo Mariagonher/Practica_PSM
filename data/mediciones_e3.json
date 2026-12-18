@@ -1,0 +1,244 @@
+{
+  "schema_version": "PSM-CMEPPS-2026-E3",
+  "project_metadata": {
+    "student_id": "Mariagonher",
+    "repository_url": "https://github.com/Mariagonher/Practica_PSM",
+    "loc_counting_criterion": "Contador de LOC de Process Dashboard sobre los ficheros .java de src/main/java, sin lineas en blanco ni comentarios; v1.1 comparada con el codigo de la etiqueta v1.0 como base. Mismo criterio y configuracion en v1.0 y v1.1."
+  },
+  "metric_mapping_from_e1": [
+    {
+      "e1_original_name": "Esfuerzo estimado por incremento",
+      "canonical_metric_id": "PLAN_EFFORT_ESTIMATED",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Esfuerzo real por incremento",
+      "canonical_metric_id": "PLAN_EFFORT_ACTUAL",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Minutos por fase",
+      "canonical_metric_id": "RES_EFFORT_BY_PHASE",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Tamano real (LOC)",
+      "canonical_metric_id": "SIZE_LOC_TOTAL",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "LOC incorporadas o modificadas en el incremento",
+      "canonical_metric_id": "SIZE_LOC_DELTA",
+      "unit": "loc"
+    },
+    {
+      "e1_original_name": "Numero de clases por version",
+      "canonical_metric_id": "SIZE_CLASSES_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Numero de metodos por version",
+      "canonical_metric_id": "SIZE_METHODS_COUNT",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Defectos por fase de introduccion",
+      "canonical_metric_id": "QUAL_DEFECTS_INJECTED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Defectos por fase de deteccion/eliminacion",
+      "canonical_metric_id": "QUAL_DEFECTS_REMOVED_PHASE",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Esfuerzo de correccion (minutos de correccion)",
+      "canonical_metric_id": "RES_DEFECT_FIX_EFFORT",
+      "unit": "minutes"
+    },
+    {
+      "e1_original_name": "Esfuerzo de correccion (Failure COQ)",
+      "canonical_metric_id": "QUAL_FAILURE_COQ_PCT",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Unidades de trabajo comprometidas",
+      "canonical_metric_id": "PLAN_ISSUES_COMMITTED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Unidades de trabajo completadas",
+      "canonical_metric_id": "PLAN_ISSUES_COMPLETED",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Cycle time de una unidad",
+      "canonical_metric_id": "PLAN_UNIT_CYCLE_TIME",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "Incidencias de regresion",
+      "canonical_metric_id": "QUAL_REGRESSION_DEFECTS",
+      "unit": "count"
+    },
+    {
+      "e1_original_name": "Productividad fisica LOC/hora",
+      "canonical_metric_id": "PERF_PRODUCTIVITY_LOC_H",
+      "unit": "loc_per_hour"
+    },
+    {
+      "e1_original_name": "Error porcentual firmado de estimacion",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_SIGNED",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "Error absoluto de estimacion",
+      "canonical_metric_id": "PERF_ESTIMATION_ERROR_ABS",
+      "unit": "percentage"
+    },
+    {
+      "e1_original_name": "URL, etiqueta, commit y fecha de publicacion de la release",
+      "canonical_metric_id": "TECH_RELEASE_INFO",
+      "unit": "metadata"
+    },
+    {
+      "e1_original_name": "Tiempo commit a release",
+      "canonical_metric_id": "TECH_LEAD_TIME_DELIVERY",
+      "unit": "hours"
+    },
+    {
+      "e1_original_name": "CPI (indice coste-rendimiento)",
+      "canonical_metric_id": "custom_metrics.CPI",
+      "unit": "ratio"
+    }
+  ],
+  "increments": {
+    "v1.0": {
+      "release_tag": "v1.0",
+      "release_url": "https://github.com/Mariagonher/Practica_PSM/releases/tag/v1.0",
+      "release_date": "2026-12-15T10:53:04Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 140,
+        "PLAN_EFFORT_ACTUAL": 206,
+        "PLAN_ISSUES_COMMITTED": 4,
+        "PLAN_ISSUES_COMPLETED": 4,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 75,
+          "design": 53,
+          "code": 49,
+          "compile": 20,
+          "test": 5,
+          "postmortem": 4
+        },
+        "RES_DEFECT_FIX_EFFORT": 0,
+        "SIZE_LOC_TOTAL": 85,
+        "SIZE_LOC_DELTA": 85,
+        "SIZE_CLASSES_COUNT": 4,
+        "SIZE_METHODS_COUNT": 10,
+        "SIZE_WMC_TOTAL": null,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_FAILURE_COQ_PCT": 0,
+        "QUAL_REGRESSION_DEFECTS": null,
+        "PERF_PRODUCTIVITY_LOC_H": 24.8,
+        "PERF_ESTIMATION_ERROR_SIGNED": 47.14,
+        "PERF_ESTIMATION_ERROR_ABS": 47.14,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.0",
+          "date": "2026-12-15T10:53:04Z",
+          "commit": "2dfad1537930c815cca4baa197a08a41ff7b896a"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 2.11
+      },
+      "custom_metrics": {
+        "CPI": {
+          "value": 0.68,
+          "definition": "tiempo planificado / tiempo real (Process Dashboard)",
+          "unit": "ratio"
+        },
+        "notes": {
+          "defects": "Process Dashboard no tiene defectos registrados (0). Incidencias menores corregidas al momento no se registraron como defectos.",
+          "time": "Planeacion (75 min) incluye tiempo con el reloj en marcha por olvido; no se ha modificado.",
+          "lead_time_criterion": "Desde el ultimo commit que modifica src/ (1935855) hasta la publicacion de la release."
+        }
+      }
+    },
+    "v1.1": {
+      "release_tag": "v1.1",
+      "release_url": "https://github.com/Mariagonher/Practica_PSM/releases/tag/v1.1",
+      "release_date": "2026-12-18T23:28:58Z",
+      "measurements": {
+        "PLAN_EFFORT_ESTIMATED": 150,
+        "PLAN_EFFORT_ACTUAL": 72,
+        "PLAN_ISSUES_COMMITTED": 5,
+        "PLAN_ISSUES_COMPLETED": 5,
+        "PLAN_UNIT_CYCLE_TIME": null,
+        "RES_EFFORT_BY_PHASE": {
+          "planning": 4,
+          "design": 9,
+          "code": 24,
+          "compile": 4,
+          "test": 23,
+          "postmortem": 8
+        },
+        "RES_DEFECT_FIX_EFFORT": 0,
+        "SIZE_LOC_TOTAL": 147,
+        "SIZE_LOC_DELTA": 83,
+        "SIZE_CLASSES_COUNT": 6,
+        "SIZE_METHODS_COUNT": 17,
+        "SIZE_WMC_TOTAL": null,
+        "QUAL_DEFECTS_INJECTED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_DEFECTS_REMOVED_PHASE": {
+          "planning": 0,
+          "design": 0,
+          "code": 0,
+          "compile": 0,
+          "test": 0
+        },
+        "QUAL_FAILURE_COQ_PCT": 0,
+        "QUAL_REGRESSION_DEFECTS": 0,
+        "PERF_PRODUCTIVITY_LOC_H": 69.2,
+        "PERF_ESTIMATION_ERROR_SIGNED": -52.0,
+        "PERF_ESTIMATION_ERROR_ABS": 52.0,
+        "TECH_RELEASE_INFO": {
+          "tag": "v1.1",
+          "date": "2026-12-18T23:28:58Z",
+          "commit": "36551c6e4b7f21144683b51ace598f129afee274"
+        },
+        "TECH_LEAD_TIME_DELIVERY": 48.39
+      },
+      "custom_metrics": {
+        "CPI": {
+          "value": 2.08,
+          "definition": "tiempo planificado / tiempo real (Process Dashboard)",
+          "unit": "ratio"
+        },
+        "notes": {
+          "defects": "Process Dashboard no tiene defectos registrados (0). Regresion: 9 casos ejecutados sin fallos.",
+          "time": "El reloj siguio en marcha en la fase activa; el reparto por fases es aproximado. La estimacion se ajusto de 1:50 a 2:30 antes de escribir codigo.",
+          "lead_time_criterion": "Desde el ultimo commit que modifica src/ (b903446) hasta la publicacion de la release.",
+          "scope": "PLAN_ISSUES_COMMITTED incluye la issue #10 (entrega de mediciones), cerrada al entregar."
+        }
+      }
+    }
+  }
+}
