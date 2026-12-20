@@ -110,6 +110,11 @@
       "e1_original_name": "CPI (indice coste-rendimiento)",
       "canonical_metric_id": "custom_metrics.CPI",
       "unit": "ratio"
+    },
+    {
+      "e1_original_name": "Complejidad estructural WMC (no medida en esta practica)",
+      "canonical_metric_id": "SIZE_WMC_TOTAL",
+      "unit": "complexity"
     }
   ],
   "increments": {
@@ -168,11 +173,6 @@
           "value": 0.68,
           "definition": "tiempo planificado / tiempo real (Process Dashboard)",
           "unit": "ratio"
-        },
-        "notes": {
-          "defects": "Process Dashboard no tiene defectos registrados (0). Incidencias menores corregidas al momento no se registraron como defectos.",
-          "time": "Planeacion (75 min) incluye tiempo con el reloj en marcha por olvido; no se ha modificado.",
-          "lead_time_criterion": "Desde el ultimo commit que modifica src/ (1935855) hasta la publicacion de la release."
         }
       }
     },
@@ -231,12 +231,6 @@
           "value": 2.08,
           "definition": "tiempo planificado / tiempo real (Process Dashboard)",
           "unit": "ratio"
-        },
-        "notes": {
-          "defects": "Process Dashboard no tiene defectos registrados (0). Regresion: 9 casos ejecutados sin fallos.",
-          "time": "El reloj siguio en marcha en la fase activa; el reparto por fases es aproximado. La estimacion se ajusto de 1:50 a 2:30 antes de escribir codigo.",
-          "lead_time_criterion": "Desde el ultimo commit que modifica src/ (b903446) hasta la publicacion de la release.",
-          "scope": "PLAN_ISSUES_COMMITTED incluye la issue #10 (entrega de mediciones), cerrada al entregar."
         }
       }
     }
