@@ -1,0 +1,49 @@
+LEEME - Entrega E3 (Ahorcado v1.0 y v1.1) - Maria Gonzalez Hernandez
+=====================================================================
+
+Este archivo documenta criterios del fichero mediciones_e3.json. Va aparte
+del JSON para que este contenga solo medidas.
+
+1. Defectos
+   Process Dashboard no tiene ningun defecto registrado en v1.0 ni en v1.1,
+   por lo que los defectos por fase, el esfuerzo de correccion y el Failure COQ
+   se indican como 0. Los incidentes menores (archivos guardados vacios,
+   comandos mal escritos) se corrigieron en el momento y no se registraron
+   como defectos. Regresion en v1.1: 9 casos ejecutados sin fallos
+   (docs/casos-prueba-v1.1.md). En v1.0 no aplica (null).
+
+2. Esfuerzo y reloj
+   v1.0: la fase Planeacion (75 min) incluye tiempo con el reloj en marcha por
+   olvido. No se ha modificado.
+   v1.1: el reloj siguio en marcha en la fase activa en cada momento, por lo que
+   el reparto por fases es aproximado. La estimacion se ajusto de 1:50 a 2:30
+   antes de escribir codigo.
+
+3. Productividad (PERF_PRODUCTIVITY_LOC_H)
+   Se calcula como en Process Dashboard: LOC anadidas y modificadas (A+M) entre
+   horas de esfuerzo. v1.0: 85 LOC / 3,43 h = 24,8. v1.1: 83 LOC / 1,2 h = 69,2.
+   Es un valor descriptivo, no una medida de productividad global.
+
+4. Tiempo de commit a release (TECH_LEAD_TIME_DELIVERY)
+   Desde el ultimo commit que modifica src/ hasta la publicacion de la release.
+   v1.0: commit 1935855 (2026-12-15T08:46:21Z) -> release 2026-12-15T10:53:04Z.
+   v1.1: commit b903446 (2026-12-16T23:05:27Z) -> release 2026-12-18T23:28:58Z.
+   El commit indicado en TECH_RELEASE_INFO es el commit de la etiqueta (merge
+   del ultimo Pull Request), distinto del ultimo commit de codigo.
+
+5. Unidades de trabajo
+   v1.0: 4 comprometidas (#2 a #5), 4 completadas.
+   v1.1: 5 comprometidas (#6 a #10), 5 completadas. La #10 es la entrega de
+   las mediciones y se cerro al fusionar el PR con el JSON.
+
+6. Metricas no medidas (null)
+   PLAN_UNIT_CYCLE_TIME (cycle time por unidad) y SIZE_WMC_TOTAL.
+
+7. Tamano
+   LOC con el contador de Process Dashboard sobre src/main/java; v1.1 comparada
+   con el codigo de la etiqueta v1.0. v1.0: 85 LOC, 4 clases, 10 metodos.
+   v1.1: 147 LOC (83 anadidas y modificadas), 6 clases, 17 metodos.
+
+8. CPI (custom_metrics)
+   Tiempo planificado / tiempo real. v1.0: 0,68. v1.1: 2,08 (condicionado por
+   el reparto aproximado del reloj).
